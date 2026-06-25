@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# 封面图片(98张~150MB, 可通过 export_covers.py 重新导出)
+covers/
+
+# 可视化图表保留在仓库(方便README展示)
+# charts/ — 不排除
+
+# IDE
+.vscode/
+.idea/
+.claude/
+
+# 输出文件
+*.pptx
+
+# 敏感文件
+cookies.txt
+
+# 数据文件(太大/可重新生成)
+danmaku.json
+danmaku_data.js
+video/
+
+# Vue仪表盘(独立子项目)
+vue-dashboard/
+
+# 临时文件
+*.tmp
+~$*
+"~$采集与清洗期末.docx"
+
+# Office文档
+*.docx
